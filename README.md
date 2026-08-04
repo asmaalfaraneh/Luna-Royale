@@ -22,8 +22,8 @@ Luna Royale is a modern and elegant restaurant website built using HTML, CSS, an
 - JavaScript (ES6)
 
 ## Preview
+<img width="1366" height="724" alt="Luna Royale4" src="https://github.com/user-attachments/assets/fc758dcd-ce14-4307-a6d3-7b8ac8043197" />
 
-(Add screenshots here)
 
 ## Live Demo
 
