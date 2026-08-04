@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<nav>
+    <h1>Luna Royale</h1>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="contact-hero">
+    <h2>Contact Luna Royale</h2>
+    <p>
+        We would love to hear from you.
+    </p>
+</section>
+
+<section class="contact-section">
+    <div class="contact-info">
+        <h2>Visit Us</h2>
+        <p><strong>Phone:</strong> +962 7 9000 1234</p>
+        <p><strong>Email:</strong> info@lunaroyale.com</p>
+        <p><strong>Opening Hours:</strong></p>
+        <p>Sunday - Thursday</p>
+        <p>10:00 AM - 11:00 PM</p>
+        <p><strong>Location:</strong></p>
+        <p>Amman, Jordan</p>
+    </div>
+
+    <div class="contact-form">
+        <h2>Send a Message</h2>
+        <form id="contactForm">
+            <input type="text"
+            id="name"
+            name="name"
+            placeholder="Your Name"
+            required>
+
+            <input type="email"
+            id="email"
+            name="email"
+            placeholder="Your Email"
+            required>
+
+            <textarea
+            id="message"
+            name="message"
+            placeholder="Write your message"
+            required>
+            </textarea>
+
+            <button type="submit" id="submitBtn">
+                Send Message
+            </button>
+            <p id="formStatus"></p>
+        </form>
+    </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
