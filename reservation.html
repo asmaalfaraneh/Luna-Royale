@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reserve a Table - Luna Royale</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div id="pageLoader" class="page-loader">
+    <div class="loader-spinner"></div>
+</div>
+
+<nav>
+    <h1>Luna Royale</h1>
+    <div class="nav-right">
+<ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="reservation.html" class="nav-cta">Reserve a Table</a></li>
+    </ul>
+        <button id="darkModeToggle" class="mode-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">&#127769;</button>
+    </div>
+</nav>
+
+<section class="reservation-hero">
+    <h2>Reserve Your Table</h2>
+    <p>
+        Book your luxury dining experience at Luna Royale.
+    </p>
+</section>
+
+<section class="reservation-section">
+    <div class="reservation-form">
+        <h2>Table Reservation</h2>
+        <form id="reservationForm">
+            <input type="text"
+            id="resName"
+            name="name"
+            placeholder="Your Name"
+            required>
+
+            <input type="tel"
+            id="resPhone"
+            name="phone"
+            placeholder="Your Phone Number"
+            required>
+
+            <select id="resGuests" name="guests" required>
+                <option value="" disabled selected>Number of Guests</option>
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+                <option value="6">6 Guests</option>
+                <option value="7">7 Guests</option>
+                <option value="8">8 Guests</option>
+                <option value="9+">9+ Guests</option>
+            </select>
+
+            <input type="date"
+            id="resDate"
+            name="date"
+            required>
+
+            <select id="resTime" name="time" required>
+                <option value="" disabled selected>Select Time</option>
+                <option value="10:00 AM">10:00 AM</option>
+                <option value="10:30 AM">10:30 AM</option>
+                <option value="11:00 AM">11:00 AM</option>
+                <option value="11:30 AM">11:30 AM</option>
+                <option value="12:00 PM">12:00 PM</option>
+                <option value="12:30 PM">12:30 PM</option>
+                <option value="1:00 PM">1:00 PM</option>
+                <option value="1:30 PM">1:30 PM</option>
+                <option value="6:00 PM">6:00 PM</option>
+                <option value="6:30 PM">6:30 PM</option>
+                <option value="7:00 PM">7:00 PM</option>
+                <option value="7:30 PM">7:30 PM</option>
+                <option value="8:00 PM">8:00 PM</option>
+                <option value="8:30 PM">8:30 PM</option>
+                <option value="9:00 PM">9:00 PM</option>
+                <option value="9:30 PM">9:30 PM</option>
+                <option value="10:00 PM">10:00 PM</option>
+                <option value="10:30 PM">10:30 PM</option>
+            </select>
+
+            <textarea
+            id="resNotes"
+            name="notes"
+            placeholder="Special requests (optional)"></textarea>
+
+            <button type="submit" id="resSubmitBtn">
+                Confirm Reservation
+            </button>
+        </form>
+    </div>
+</section>
+<div id="toastContainer" class="toast-container"></div>
+
+<button id="backToTop" class="back-to-top" aria-label="Back to top">&uarr;</button>
+
+<script src="script.js"></script>
+</body>
+</html>
